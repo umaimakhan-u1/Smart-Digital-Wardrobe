@@ -1,0 +1,4 @@
+3,Beige Shoes,Shoes,Beige,42,3000.0,images/beige-shoes.jpg,2
+1,Blue Button-Down Shirt,Shirt,Blue,M,1500.0,images/blue-shirt.jpg,0
+4,black jacket,Other,Not specified,Not specified,5000.0,images/jacket.jpg,1
+2,Brown Trouser,Trouser,Brown,M,2000.0,images/brown-trouser.jpg,0
